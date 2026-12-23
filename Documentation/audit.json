@@ -1,0 +1,21 @@
+{
+  "synthetic_data": true,
+  "ledger_records": 1920,
+  "cash_movements": 480,
+  "measures": 125,
+  "report_pages": 5,
+  "FY2026_all_units": {
+    "Revenue": 98946256,
+    "GrossProfit": 52924195,
+    "EBITDA": 31349878,
+    "EBIT": 27851704,
+    "NetIncome": 19941357,
+    "GrossMargin": 0.5348781969072179,
+    "EBITDAMargin": 0.3168374354659766,
+    "OperatingCashFlow": 20178245,
+    "Capex": -10621818,
+    "FreeCashFlow": 9556427,
+    "OpeningCash": 18094064,
+    "ClosingCash": 25901402
+  }
+}

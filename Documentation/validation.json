@@ -1,0 +1,8 @@
+{
+  "report_definition_validation": "Microsoft Power BI Report Authoring CLI 0.5.0 passed (0 errors, 0 warnings)",
+  "report_visuals": 107,
+  "bound_fields_checked": 75,
+  "broken_field_references": [],
+  "desktop_screenshot_prior_version": "User confirmed data loaded; KPI and cash panel rendered black, navigation labels were missing and tables clipped. Patched colors, URI percent escapes, labels and table row sizing.",
+  "desktop_render_this_version": "not yet verified"
+}

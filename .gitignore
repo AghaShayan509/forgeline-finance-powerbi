@@ -1,0 +1,7 @@
+**/.pbi/
+**/*.abf
+**/cache.abf
+**/localSettings.json
+**/unappliedChanges.json
+.DS_Store
+Thumbs.db
