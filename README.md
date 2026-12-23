@@ -8,7 +8,7 @@ A native Power BI portfolio project showing how an executive finance team can mo
 
 [**Download the 60-second walkthrough (MP4)**](https://github.com/AghaShayan509/forgeline-finance-powerbi/raw/refs/heads/main/media/ForgeLine-Finance-Portfolio.mp4) · [English captions](media/ForgeLine-Finance.en.srt)
 
-GitHub's file viewer does not preview this MP4. Use the direct link to download it and open it in your video player.
+https://github.com/user-attachments/assets/8a4921fa-2912-4859-a251-03ce2dd14647
 
 ### 1. Finance overview
 
