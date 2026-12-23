@@ -1,14 +1,15 @@
 # ForgeLine Finance | Executive Finance Dashboard
 
+https://github.com/user-attachments/assets/8a4921fa-2912-4859-a251-03ce2dd14647
+
+[**Download the 60-second walkthrough (MP4)**](https://github.com/AghaShayan509/forgeline-finance-powerbi/raw/refs/heads/main/media/ForgeLine-Finance-Portfolio.mp4) · [English captions](media/ForgeLine-Finance.en.srt)
+
 A native Power BI portfolio project showing how an executive finance team can monitor financial performance, explain budget variance, and understand cash movements through a single interactive report.
 
 **Data:** Synthetic, illustrative business data in EUR for fiscal years 2025 and 2026. ForgeLine Finance is a fictional company; no confidential employer data is included.
 
 ## Report preview
 
-[**Download the 60-second walkthrough (MP4)**](https://github.com/AghaShayan509/forgeline-finance-powerbi/raw/refs/heads/main/media/ForgeLine-Finance-Portfolio.mp4) · [English captions](media/ForgeLine-Finance.en.srt)
-
-https://github.com/user-attachments/assets/8a4921fa-2912-4859-a251-03ce2dd14647
 
 ### 1. Finance overview
 
