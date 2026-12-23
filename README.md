@@ -41,6 +41,14 @@ Opening and closing cash, operating cash and free cash flow, cash conversion, an
 
 A visual overview of the report's underlying tables, business definitions and data quality checks. The SVG diagram is a documentation visual rather than a live relationship editor.
 
+## Data model (star schema)
+
+![ForgeLine Finance semantic model: tables, keys and six active one-to-many relationships](Documentation/Data-Model-Diagram.svg)
+
+The Ledger and Cash Movements fact tables share Date and Business Unit dimensions; Account and Cash Flow Category are dedicated dimensions. P&L Lines and Finance Measures are disconnected tables used for statement presentation and calculations. All six relationships are active and filter from dimension to fact.
+
+[View the relationship diagram](Documentation/Data-Model-Diagram.svg) · [Read the model documentation](Documentation/Data-Model.md)
+
 ## Technical architecture
 
 - Eight tables: Date, Business Unit, Account, P&L Lines, Cash Flow Category, Ledger, Cash Movements, and Finance Measures.
